@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Sanjna Prajapati</title>
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="navbar">
+      <h1 class="logo">Sanjna Prajapati</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="hero">
+      <h2>Get In <span>Touch</span></h2>
+      <p>Have a question or want to work together? Feel free to reach out!</p>
+    </div>
+  </header>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact">
+    <div class="contact-container">
+      
+      <div class="contact-info">
+        <h3>Contact Information</h3>
+        <p><strong>Email:</strong> sanjnap5920419@gmail.com</p>
+        <p><strong>Phone:</strong> +91-9930687374</p>
+        <p><strong>Location:</strong> Mumbai, India</p>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <h3>Send Me a Message</h3>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Sanjna Prajapati | All Rights Reserved</p>
+  </footer>
+
+  <!-- ===== JAVASCRIPT FOR POPUP ===== -->
+  <script>
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(event) {
+      event.preventDefault(); // Prevent real form submission
+      alert('✅ Thank you! Your message has been sent successfully.');
+      form.reset(); // Clear form after submission
+    });
+  </script>
+
+</body>
+</html>
